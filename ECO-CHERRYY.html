@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco-Cherry 🍒 | Catálogo de Productos</title>
+    <style>
+        /* Paleta de colores Eco-Cherry */
+        :root {
+            --color-fondo: #fff0f5; 
+            --color-texto: #4a0a18; 
+            --color-primario: #d90429; 
+            --color-secundario: #ff4d6d; 
+            --color-acento: #ffb3c6; 
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--color-fondo);
+            color: var(--color-texto);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: white;
+            padding: 30px 20px;
+            text-align: center;
+            border-bottom: 5px solid var(--color-primario);
+            box-shadow: 0 4px 10px rgba(217, 4, 41, 0.1);
+        }
+
+        h1 {
+            color: var(--color-primario);
+            margin: 0;
+            font-size: 3em;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.2em;
+            color: var(--color-secundario);
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Estilos para los títulos de cada sección */
+        .seccion-titulo {
+            text-align: left;
+            border-bottom: 3px dashed var(--color-acento);
+            padding-bottom: 10px;
+            margin: 50px 0 30px 0;
+            color: var(--color-texto);
+            font-size: 2em;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .catalogo {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 30px;
+        }
+
+        .producto {
+            background-color: white;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(255, 77, 109, 0.1);
+            border: 2px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        .producto:hover {
+            transform: translateY(-8px);
+            border: 2px solid var(--color-acento);
+            box-shadow: 0 8px 20px rgba(217, 4, 41, 0.2);
+        }
+
+        .producto img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+            background-color: var(--color-fondo);
+        }
+
+        .producto h3 {
+            color: var(--color-primario);
+            margin: 15px 0 10px;
+            font-size: 1.3em;
+        }
+
+        .producto p {
+            font-size: 0.95em;
+            color: #666;
+            line-height: 1.4;
+            height: 60px; /* Mantiene la altura uniforme */
+        }
+
+        .precio {
+            font-size: 1.3em;
+            font-weight: 900;
+            color: var(--color-secundario);
+            margin: 15px 0;
+        }
+
+        .btn-agregar {
+            background-color: var(--color-primario);
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: bold;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            width: 100%;
+        }
+
+        .btn-agregar:hover {
+            background-color: var(--color-secundario);
+            transform: scale(1.02);
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background-color: var(--color-texto);
+            color: var(--color-fondo);
+            margin-top: 60px;
+            border-top: 5px solid var(--color-secundario);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🍒 Eco-Cherry 🍓</h1>
+        <p>Velas estéticas y rutinas de cuidado personal con explosión frutal</p>
+    </header>
+
+    <main>
+        
+        <!-- SECCIÓN: VELAS ESTÉTICAS -->
+        <h2 class="seccion-titulo">🕯️ Velas Estéticas</h2>
+        <section class="catalogo">
+            <div class="producto">
+                <img src="https://http2.mlstatic.com/D_NQ_NP_609254-MLM107451511003_022026-O.webp">
+                <h3>Vela "Michi" Dormido</h3>
+                <p>Figura de gato en cera de soya eco-friendly. Aroma intenso a cereza negra.</p>
+                <div class="precio">$180.00 MXN</div>
+                <button class="btn-agregar">Añadir al carrito 🍒</button>
+            </div>
+ <div class="producto">
+                <img src="https://img.kwcdn.com/product/fancy/49726d8c-4195-417a-b00b-ddb8f1aabe38.jpg?imageMogr2/auto-orient%7CimageView2/2/w/800/q/70/format/webp">
+                <h3>Vela "Amor de gatitos" </h3>
+                <p>Figura de gato en cera de soya eco-friendly. Aroma intenso a sandía.</p>
+                <div class="precio">$180.00 MXN</div>
+                <button class="btn-agregar">Añadir al carrito 🍒</button>
+            </div>
+ <div class="producto">
+                <img src="https://www.curiosite.es/img/auto_catalogo/wp737/39998_737px_q70.webp">
+                <h3>Vela "Neko"gato de la suerte </h3>
+                <p>Figura de gato en cera de soya eco-friendly. Aroma intenso a lavanda.</p>
+                <div class="precio">$180.00 MXN</div>
+                <button class="btn-agregar">Añadir al carrito 🍒</button>
+            </div>
+            <div class="producto">
+
+            <div class="producto">
+                <img src="https://i.etsystatic.com/33939021/r/il/42dfe1/3827752245/il_fullxfull.3827752245_4ynd.jpg">
+                <h3>Vela Busto "Venus"</h3>
+                <p>Estatua clásica en cera natural. Delicioso aroma a fresas con crema.</p>
+                <div class="precio">$220.00 MXN</div>
+                <button class="btn-agregar">Añadir al carrito 🍓</button>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: CUIDADO CAPILAR -->
+        <h2 class="seccion-titulo">🧴 Cuidado Capilar</h2>
+        <section class="catalogo">
+            <div class="producto">
+                <img src="https://chatgpt.com/backend-api/estuary/content?id=file_00000000c03471f8a26be4ef9d18577d&ts=494615&p=fsns&cid=1&sig=54620db8b569381c6a9051fa8b655340b01826b207e58488164bc0e3e58b444c&v=0">
+                <h3>Shampoo Sólido Frutos Rojos</h3>
+                <p>Limpieza profunda sin sulfatos. Fortalece la raíz con extracto de frambuesa.</p>
+                <div class="precio">$120.00 MXN</div>
+                <button class="btn-agregar">Añadir al carrito 🍒</button>
+            </div>
+            <div class="producto">
+                <img src="https://via.placeholder.com/240x220/fff0f5/ff4d6d?text=Mascarilla+Capilar" alt="Mascarilla Capilar">
+                <h3>Mascarilla Reparadora Fresa</h3>
+                <p>Ideal para hidratar y revivir el cabello procesado o teñido. Manteca de karité y fresa.</p>
+                <div class="precio">$150.00 MXN</div>
+                <button class="btn-agregar">Añadir al carrito 🍓</button>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: HIGIENE CORPORAL Y FACIAL -->
+        <h2 class="seccion-titulo">🌿 Higiene Corporal y Facial</h2>
+        <section class="catalogo">
+            <div class="producto">
+                <img src="https://via.placeholder.com/240x220/ffb3c6/d90429?text=Serum+Facial" alt="Sérum Facial">
+                <h3>Sérum Facial Antioxidante</h3>
+                <p>El paso infaltable en tu rutina de skincare. Textura ligera con vitamina C de cereza.</p>
+                <div class="precio">$190.00 MXN</div>
+                <button class="btn-agregar">Añadir al carrito 🍒</button>
+            </div>
+            <div class="producto">
+                <img src="https://via.placeholder.com/240x220/fff0f5/ff4d6d?text=Jabon+Exfoliante" alt="Jabón Exfoliante">
+                <h3>Jabón Exfoliante Fresa</h3>
+                <p>Glicerina vegetal con semillas de fresa reales para una exfoliación corporal suave.</p>
+                <div class="precio">$90.00 MXN</div>
+                <button class="btn-agregar">Añadir al carrito 🍓</button>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: HIGIENE BUCAL Y PERSONAL -->
+        <h2 class="seccion-titulo">🦷 Higiene Bucal y Personal</h2>
+        <section class="catalogo">
+            <div class="producto">
+                <img src="https://via.placeholder.com/240x220/ffb3c6/d90429?text=Pasta+Dental" alt="Pasta Dental Sólida">
+                <h3>Tabletas Dentales Menta-Fresa</h3>
+                <p>Alternativa zero-waste a la pasta tradicional. Sabor refrescante y dulce a la vez.</p>
+                <div class="precio">$85.00 MXN</div>
+                <button class="btn-agregar">Añadir al carrito 🍒</button>
+            </div>
+            <div class="producto">
+                <img src="https://via.placeholder.com/240x220/fff0f5/ff4d6d?text=Desodorante+Crema" alt="Desodorante Natural">
+                <h3>Desodorante en Crema Cereza</h3>
+                <p>Fórmula natural sin aluminio. Neutraliza olores todo el día cuidando tu piel.</p>
+                <div class="precio">$110.00 MXN</div>
+                <button class="btn-agregar">Añadir al carrito 🍓</button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Eco-Cherry por Daniela. Diseñado y hecho a mano con amor y aroma a frutas.</p>
+    </footer>
+
+</body>
+</html>
